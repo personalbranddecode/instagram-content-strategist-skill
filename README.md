@@ -1,7 +1,7 @@
 # Personal Brand Decode: Instagram skills for Claude
 
 By Saud Samir, [@personalbranddecode](https://www.instagram.com/personalbranddecode/).
-For creators, coaches and founders.
+For creators, coaches, consultants, business owners and founders.
 
 Your expertise deserves better content. These 14 skills help Claude plan it,
 write it and check it, in your voice. They write. You post.
