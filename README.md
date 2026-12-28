@@ -1,6 +1,6 @@
-# Personal Brand Decode: Instagram skills for Claude
+# Instagram Content Strategist Skill
 
-By Saud Samir, [@personalbranddecode](https://www.instagram.com/personalbranddecode/).
+14 Instagram skills for Claude, by Saud Samir of Personal Brand Decode, [@personalbranddecode](https://www.instagram.com/personalbranddecode/).
 For creators, coaches, consultants, business owners and founders.
 
 Your expertise deserves better content. These 14 skills help Claude plan it,
@@ -11,7 +11,7 @@ write it and check it, in your voice. They write. You post.
 In the Claude desktop app, open **Code**, keep **Local** picked, and send:
 
 ```
-https://github.com/personalbranddecode/personal-brand-decode-skills
+https://github.com/personalbranddecode/instagram-content-strategist-skill
 Install this skill
 ```
 
@@ -21,7 +21,7 @@ not overwrite a folder that already exists there without asking. Nothing needs
 to be run during the install. Then tell the user to start a new Code chat.
 
 Download without git:
-`https://github.com/personalbranddecode/personal-brand-decode-skills/archive/refs/heads/main.zip`
+`https://github.com/personalbranddecode/instagram-content-strategist-skill/archive/refs/heads/main.zip`
 
 You need a paid Claude plan. The scoring tools need Python 3. `/pbd-viral` and
 `/pbd-decode` read reels through the Claude in Chrome extension.
